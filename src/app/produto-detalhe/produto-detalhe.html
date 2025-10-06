@@ -1,0 +1,12 @@
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+<div class="container-fluid">
+
+  <h2>Detalhes do Produto</h2>
+
+  <div *ngIf="produto">
+    <p><strong>Nome:</strong> {{ produto.nome }}</p>
+    <p><strong>Preço:</strong> R$ {{ produto.preco }}</p>
+    <p><strong>Descrição:</strong> {{ produto.descricao }}</p>
+    <p><strong>Em Estoque:</strong> {{ produto.emEstoque ? 'Sim' : 'Não' }}</p>
+  </div>
+</div>
